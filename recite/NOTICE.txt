@@ -1,0 +1,6 @@
+Optional speech runtime
+Transformers.js 3.8.1, copyright Hugging Face, Apache-2.0 (runtime/LICENSE-Transformers.txt).
+ONNX Runtime Web 1.22.0-dev.20250409-89f8206ba4, copyright Microsoft Corporation, MIT (LICENSE-ONNX-Runtime.txt).
+ONNX Runtime's dependency notices are in ThirdPartyNotices.txt.
+These files are fetched by the app only after the learner agrees to the optional download.
+The separately hosted Tarteel model is Apache-2.0. Its host must include the converter's LICENSE and NOTICE.
