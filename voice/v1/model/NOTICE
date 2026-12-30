@@ -1,0 +1,4 @@
+tarteel-ai/whisper-base-ar-quran, Apache-2.0
+Source: https://huggingface.co/tarteel-ai/whisper-base-ar-quran
+Revision: fa07a8388b0a3969473357a48146320dd8cfbd36
+Modified: Optimum ONNX export, unsigned 8-bit MatMul/Gather quantization including subgraphs, and language/task generation metadata restored from the source tokenizer.

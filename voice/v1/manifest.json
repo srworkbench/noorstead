@@ -1,0 +1,38 @@
+{
+  "model/LICENSE": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "model/NOTICE": {
+    "bytes": 328,
+    "sha256": "0f23b356bd6703c9e57e51ffed227b443ebc746f9f6e39ab35c3de0ff740f5da"
+  },
+  "model/config.json": {
+    "bytes": 1225,
+    "sha256": "8171007e509d5d2f5d238247b0068a59232cc7cf32a1a8df575417502dc768da"
+  },
+  "model/generation_config.json": {
+    "bytes": 2511,
+    "sha256": "39a57796483b33e97098aada73bba2fc6b703dab289d1763466c972538e26500"
+  },
+  "model/onnx/decoder_model_merged_quantized.onnx": {
+    "bytes": 79335521,
+    "sha256": "f69af9db3ca772f194c73fe1458f4777c7eb9cbabb75ff9b62ed2095261dde1f"
+  },
+  "model/onnx/encoder_model_quantized.onnx": {
+    "bytes": 25871596,
+    "sha256": "2bd537ba5101316a6ee1da5f17e04fe550a7a6be3facc75dd2f9d1070e292aa4"
+  },
+  "model/preprocessor_config.json": {
+    "bytes": 356,
+    "sha256": "994838f1fa6462c8b9b3c90edada831f11f3dd8b4664634e18f4694d005c9dbf"
+  },
+  "model/tokenizer.json": {
+    "bytes": 3653235,
+    "sha256": "ff789e15fa4d77dc0664d18f28c4f7a1d65a56a7d31142ad48230279385c0112"
+  },
+  "model/tokenizer_config.json": {
+    "bytes": 20524,
+    "sha256": "6dc4f9c1a0cf8d3e841890b0c4635b2e3adfc07f48360c7c0041852fac9a8844"
+  }
+}
