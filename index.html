@@ -25,9 +25,17 @@
       body { margin: 0; overflow: hidden; background: Canvas; background: light-dark(#F2F2F7, #000); }
       #launch { position: fixed; inset: 0; margin: auto; border-radius: 22%; }
       #root { display: flex; height: 100%; flex: 1; }
+      /* A page on its way out, which the router has already hidden. See src/components/WebPages.tsx. */
+      [data-moving] { display: flex !important; }
+      /* One that still has to load waits out of sight. */
+      [data-waiting] { opacity: 0; }
+      /* A tab that is not open. */
+      [data-away] { visibility: hidden; }
+      [data-over] { box-shadow: 0 0 28px rgba(0, 0, 0, 0.2); }
+      [data-under]::after { content: ''; position: absolute; inset: 0; z-index: 2; background: rgba(0, 0, 0, 0.12); pointer-events: none; }
     </style>
   <link rel="icon" href="/noorstead/favicon.ico"/><link rel="preload" href="/noorstead/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
-<link rel="stylesheet" href="/noorstead/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"><link rel="preload" href="/noorstead/assets/assets/fonts/icons.1639e9e76bdd1d446fb6173e66ee29df.ttf" as="font" crossorigin></head>
+<link rel="stylesheet" href="/noorstead/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"><link rel="preload" href="/noorstead/assets/assets/fonts/icons.20af8610fa32ceea6b590339b3211010.ttf" as="font" crossorigin></head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <img id="launch" width="48" height="48" alt="" src="/noorstead/icon-180.png" />
@@ -47,6 +55,6 @@
       });
       firstScreen.observe(root, { childList: true, subtree: true });
     </script>
-  <script src="/noorstead/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/noorstead/_expo/static/js/web/__common-90543b4e0fb30edbab64d56efdb16baf.js" defer></script><script src="/noorstead/_expo/static/js/web/index-292a500a707a537492176d3ed6da4a04.js" defer></script>
+  <script src="/noorstead/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/noorstead/_expo/static/js/web/__common-37d64ae71424eaebad57939cba41a976.js" defer></script><script src="/noorstead/_expo/static/js/web/index-5f14768e3cc6222ade99456eb017aae3.js" defer></script>
 </body>
 </html>
