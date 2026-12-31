@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <!-- A preview for people who have the link, not for search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#07110E" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-title" content="Noorstead" />
+    <meta property="og:title" content="Noorstead" />
+    <meta property="og:description" content="Prayer times, Qibla, Quran and duas." />
+    <title>Noorstead</title>
+    <link rel="apple-touch-icon" href="/noorstead/icon-180.png" />
+    <link rel="manifest" href="/noorstead/manifest.json" />
+    <script>
+      try {
+        const choice = JSON.parse(localStorage.getItem('state.v1'))?.appearance;
+        if (choice === 'light' || choice === 'dark') document.documentElement.style.colorScheme = choice;
+      } catch {}
+    </script>
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { margin: 0; overflow: hidden; background: Canvas; background: light-dark(#EDF1EE, #07110E); }
+      #launch { position: fixed; inset: 0; margin: auto; border-radius: 22%; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* A page on its way out, which the router has already hidden. See src/components/WebPages.tsx. */
+      [data-moving] { display: flex !important; }
+      /* One that still has to load waits out of sight. */
+      [data-waiting] { opacity: 0; }
+      /* A tab that is not open. */
+      [data-away] { visibility: hidden; }
+      [data-over] { box-shadow: 0 0 28px rgba(0, 0, 0, 0.2); }
+      [data-under]::after { content: ''; position: absolute; inset: 0; z-index: 2; background: rgba(0, 0, 0, 0.12); pointer-events: none; }
+    </style>
+  <link rel="icon" href="/noorstead/favicon.ico"/><link rel="preload" href="/noorstead/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" as="script" fetchpriority="high">
+<link rel="preload" href="/noorstead/_expo/static/js/web/__common-453327d2576bac953c574bfc7f28af8b.js" as="script" fetchpriority="high">
+<link rel="preload" href="/noorstead/_expo/static/js/web/index-24778297af0b07228b9b9c3d9d257a31.js" as="script" fetchpriority="high">
+<link rel="preload" href="/noorstead/assets/assets/fonts/icons.20af8610fa32ceea6b590339b3211010.ttf" as="font" crossorigin>
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <img id="launch" width="48" height="48" alt="" src="/noorstead/icon-180.png" />
+    <div id="root"></div>
+    <script>
+      const root = document.getElementById('root');
+      let launched = false;
+      function saveOffline() {
+        clearTimeout(fallback);
+        if ('serviceWorker' in navigator) navigator.serviceWorker.register('/noorstead/sw.js').catch(() => {});
+      }
+      const fallback = setTimeout(saveOffline, 15000);
+      const firstScreen = new MutationObserver(() => {
+        if (!/\p{L}/u.test(root.innerText)) return;
+        if (!launched) {
+          launched = true;
+          document.getElementById('launch')?.remove();
+        }
+        if (root.querySelector('[data-loading]')) return;
+        firstScreen.disconnect();
+        requestAnimationFrame(() => requestAnimationFrame(saveOffline));
+      });
+      firstScreen.observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-loading'] });
+    </script>
+  <script src="/noorstead/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/noorstead/_expo/static/js/web/__common-453327d2576bac953c574bfc7f28af8b.js" defer></script><script src="/noorstead/_expo/static/js/web/index-24778297af0b07228b9b9c3d9d257a31.js" defer></script>
+<script>(function(){var p=location.pathname.replace(/^\/noorstead/,'').replace(/\/$/,''),add=function(u,as){if(!u)return;var l=document.createElement('link');l.rel='preload';l.href='/noorstead/'+u;l.as=as;if(as==='font'||as==='fetch')l.crossOrigin='anonymous';document.head.appendChild(l);};add("_expo/static/js/web/_layout-5253abb4ae0742eee776cb045c087de8.js",'script');add("_expo/static/js/web/_layout-023784043ef4d388921de1fd4859c997.js",'script');if(!p){add("_expo/static/js/web/index-7f05fad3c4c26cdd6fad1169ef39bfa1.js",'script');}else if(p==='/quran'){add("_expo/static/js/web/quran-8e627098fe8fe5e541ee90a2480babd5.js",'script');}else if(p==='/duas'){add("_expo/static/js/web/duas-3e20b9af0397fc5777fb6f176c729028.js",'script');add("_expo/static/js/web/duas-2dac0506e7ae73d81870862f6ca32671.js",'script');["assets/assets/objects/tasbih.0e24c7434792dbdd1d68dfce76133c8b.webp","assets/assets/objects/names.b58e4133fe5c2d3a6abb4eb0c35d97d2.webp"].forEach(function(u){add(u,'image');});}else{var m=/^\/surah\/(\d+)$/.exec(p);if(m&&+m[1]>=1&&+m[1]<=114){add("_expo/static/js/web/[id]-bca97d60796a690e3d1b5735d682ee0d.js",'script');add("_expo/static/js/web/index-7f05fad3c4c26cdd6fad1169ef39bfa1.js",'script');add("assets/assets/web-fonts/AmiriQuran_400Regular.dfe1af2d27c52cdbd26a3e4c58de7c9e.woff2",'font');add('qdata/uthmani/'+m[1]+'.json','fetch');try{var r=JSON.parse(localStorage.getItem('state.v1')||'{}').reader||{};var lang=r.into||(navigator.language||'en').slice(0,2);if(!/^(en|ur|id|tr|fr)$/.test(lang))lang='en';add('qdata/'+lang+'/'+m[1]+'.json','fetch');}catch{}}}})();</script>
+</body>
+</html>
