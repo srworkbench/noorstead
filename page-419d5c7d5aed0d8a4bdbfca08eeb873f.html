@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <!-- A preview for people who have the link, not for search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-title" content="Noorstead" />
+    <meta property="og:title" content="Noorstead" />
+    <meta property="og:description" content="Prayer times, Qibla, Quran and duas." />
+    <title>Noorstead</title>
+    <link rel="apple-touch-icon" href="/noorstead/icon-180.png" />
+    <link rel="manifest" href="/noorstead/manifest.json" />
+    <script>
+      try {
+        const choice = JSON.parse(localStorage.getItem('state.v1'))?.appearance;
+        if (choice === 'light' || choice === 'dark') document.documentElement.style.colorScheme = choice;
+      } catch {}
+    </script>
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { margin: 0; overflow: hidden; background: Canvas; background: light-dark(#F2F2F7, #000); }
+      #launch { position: fixed; inset: 0; margin: auto; border-radius: 22%; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* A page on its way out, which the router has already hidden. See src/components/WebPages.tsx. */
+      [data-moving] { display: flex !important; }
+      /* One that still has to load waits out of sight. */
+      [data-waiting] { opacity: 0; }
+      /* A tab that is not open. */
+      [data-away] { visibility: hidden; }
+      [data-over] { box-shadow: 0 0 28px rgba(0, 0, 0, 0.2); }
+      [data-under]::after { content: ''; position: absolute; inset: 0; z-index: 2; background: rgba(0, 0, 0, 0.12); pointer-events: none; }
+    </style>
+  <link rel="icon" href="/noorstead/favicon.ico"/><link rel="preload" href="/noorstead/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
+<link rel="stylesheet" href="/noorstead/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"><link rel="preload" href="/noorstead/assets/assets/fonts/icons.20af8610fa32ceea6b590339b3211010.ttf" as="font" crossorigin></head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <img id="launch" width="48" height="48" alt="" src="/noorstead/icon-180.png" />
+    <div id="root"></div>
+    <script>
+      const root = document.getElementById('root');
+      function saveOffline() {
+        clearTimeout(fallback);
+        if ('serviceWorker' in navigator) navigator.serviceWorker.register('/noorstead/sw.js').catch(() => {});
+      }
+      const fallback = setTimeout(saveOffline, 15000);
+      const firstScreen = new MutationObserver(() => {
+        if (!/\p{L}/u.test(root.innerText)) return;
+        firstScreen.disconnect();
+        document.getElementById('launch').remove();
+        requestAnimationFrame(() => requestAnimationFrame(saveOffline));
+      });
+      firstScreen.observe(root, { childList: true, subtree: true });
+    </script>
+  <script src="/noorstead/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/noorstead/_expo/static/js/web/__common-0aef265d8a341d3b46bc61e5f134fbb5.js" defer></script><script src="/noorstead/_expo/static/js/web/index-df13a8088f7085d4d70485c0b682d694.js" defer></script>
+</body>
+</html>
